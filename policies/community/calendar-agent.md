@@ -1,7 +1,7 @@
 # Calendar and scheduling agent policy
 
 **Policy id:** `calendar-agent-demo`
-**Author:** Sudheer Kumar Vallandas (@sudheervallandas)
+**Author:** Flavio Martil (@flaviomartil)
 **Use case:** AI agents that create, invite attendees to, reschedule, cancel, or share details of calendar meetings on behalf of a user.
 
 This is a hypothetical demonstration policy, not a compliance standard. It treats scheduling as higher-risk when it reaches outside the organization, touches another person's calendar, shares meeting details or attachments with the wrong attendees, acts on instructions hidden inside an invite, or acts at bulk scale. Review and adjust the rules for your own workspace before relying on it.
